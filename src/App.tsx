@@ -1,7 +1,6 @@
 import Toolbar from "./components/Toolbar/Toolbar";
 import UserForm from "./components/UserForm/UserForm";
 
-
 const App = () => {
   return (
     <>
@@ -15,9 +14,7 @@ const App = () => {
             <UserForm />
           </div>
 
-          <div className="col-8">
-
-          </div>
+          <div className="col-8"></div>
         </div>
       </main>
     </>
